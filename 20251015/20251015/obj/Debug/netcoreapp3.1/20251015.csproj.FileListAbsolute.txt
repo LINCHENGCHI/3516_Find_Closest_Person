@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\20251015\20251015\bin\Debug\netcoreapp3.1\20251015.exe
+C:\Users\Administrator\Desktop\20251015\20251015\bin\Debug\netcoreapp3.1\20251015.deps.json
+C:\Users\Administrator\Desktop\20251015\20251015\bin\Debug\netcoreapp3.1\20251015.runtimeconfig.json
+C:\Users\Administrator\Desktop\20251015\20251015\bin\Debug\netcoreapp3.1\20251015.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\20251015\20251015\bin\Debug\netcoreapp3.1\20251015.dll
+C:\Users\Administrator\Desktop\20251015\20251015\bin\Debug\netcoreapp3.1\20251015.pdb
+C:\Users\Administrator\Desktop\20251015\20251015\obj\Debug\netcoreapp3.1\20251015.csprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\20251015\20251015\obj\Debug\netcoreapp3.1\20251015.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\20251015\20251015\obj\Debug\netcoreapp3.1\20251015.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\20251015\20251015\obj\Debug\netcoreapp3.1\20251015.dll
+C:\Users\Administrator\Desktop\20251015\20251015\obj\Debug\netcoreapp3.1\20251015.pdb
